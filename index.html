@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Morocco Sport</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f4f4;
+      color:#222;
+    }
+
+    header{
+      background:#c00000;
+      color:white;
+      padding:20px;
+      text-align:center;
+    }
+
+    nav{
+      background:#111;
+      padding:15px;
+      text-align:center;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:0 15px;
+      font-weight:bold;
+    }
+
+    .hero{
+      height:400px;
+      background:url('https://images.unsplash.com/photo-1517649763962-0c623066013b?q=80&w=1200') center/cover;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      color:white;
+      text-align:center;
+    }
+
+    .hero h1{
+      background:rgba(0,0,0,0.6);
+      padding:20px;
+      border-radius:10px;
+      font-size:45px;
+    }
+
+    .container{
+      width:90%;
+      margin:auto;
+      padding:40px 0;
+    }
+
+    .section-title{
+      text-align:center;
+      margin-bottom:30px;
+      color:#c00000;
+      font-size:32px;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+    }
+
+    .card{
+      background:white;
+      border-radius:10px;
+      overflow:hidden;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+    }
+
+    .card img{
+      width:100%;
+      height:200px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:20px;
+    }
+
+    .card-content h3{
+      margin-bottom:10px;
+      color:#c00000;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:15px;
+      padding:10px 20px;
+      background:#c00000;
+      color:white;
+      text-decoration:none;
+      border-radius:5px;
+    }
+
+    .news{
+      background:white;
+      padding:30px;
+      border-radius:10px;
+      margin-top:40px;
+    }
+
+    .news button{
+      padding:12px 20px;
+      border:none;
+      background:#111;
+      color:white;
+      cursor:pointer;
+      border-radius:5px;
+      margin-top:20px;
+    }
+
+    footer{
+      background:#111;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Morocco Sport</h1>
+  <p>Le meilleur du sport marocain</p>
+</header>
+
+<nav>
+  <a href="#">Accueil</a>
+  <a href="#">Football</a>
+  <a href="#">Basketball</a>
+  <a href="#">Athlétisme</a>
+  <a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+  <h1>Bienvenue sur Morocco Sport</h1>
+</section>
+
+<div class="container">
+
+  <h2 class="section-title">Sports Populaires</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?q=80&w=1000">
+      <div class="card-content">
+        <h3>Football Marocain</h3>
+        <p>Suivez les dernières actualités du football marocain et de la Botola Pro.</p>
+        <a href="#" class="btn">Lire Plus</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1000">
+      <div class="card-content">
+        <h3>Basketball</h3>
+        <p>Découvrez les compétitions et équipes marocaines de basketball.</p>
+        <a href="#" class="btn">Lire Plus</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?q=80&w=1000">
+      <div class="card-content">
+        <h3>Athlétisme</h3>
+        <p>Les champions marocains et les grands événements sportifs.</p>
+        <a href="#" class="btn">Lire Plus</a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="news">
+    <h2>Actualité Sportive</h2>
+    <p id="news-text">
+      Cliquez sur le bouton pour afficher une actualité sportive.
+    </p>
+
+    <button onclick="showNews()">Afficher Actualité</button>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 Morocco Sport - Tous droits réservés</p>
+</footer>
+
+<script>
+
+function showNews(){
+
+  const news = [
+    "Le Maroc prépare la CAN 2026.",
+    "Les Lions de l’Atlas impressionnent encore.",
+    "Le championnat marocain attire de nouveaux talents.",
+    "Le Maroc développe de nouvelles infrastructures sportives."
+  ];
+
+  const randomNews = news[Math.floor(Math.random() * news.length)];
+
+  document.getElementById("news-text").innerHTML = randomNews;
+}
+
+</script>
+
+</body>
+</html>
